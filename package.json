@@ -1,0 +1,9 @@
+{
+  "name": "reischedule",
+  "version": "1.0.0",
+  "description": "保育園登園スケジュール → Google Calendar同期",
+  "scripts": {
+    "generate": "node generate-ics.js"
+  },
+  "private": true
+}
