@@ -39,7 +39,9 @@ function generateEvents(schedule) {
   for (const entry of days) {
     if (entry.closed) continue;
 
-    const summary = `保育園（${childName}）${entry.start}-${entry.end}`;
+    const startH = parseInt(entry.start.split(':')[0], 10);
+    const endH = parseInt(entry.end.split(':')[0], 10);
+    const summary = `${startH}-${endH}保育`;
     const uid = generateUID(year, month, entry.day);
     const dtstart = formatDateTime(year, month, entry.day, entry.start);
     const dtend = formatDateTime(year, month, entry.day, entry.end);
